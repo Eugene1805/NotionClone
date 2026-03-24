@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notion Clone</title>
+    <link rel="icon" type="image/png" href="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/notion-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Notion Clone</h2>
+                <div class="header-buttons">
+                    <button class="btn-theme" id="btnTheme" title="Cambiar tema">🌙</button>
+                    <button class="btn-new" id="btnNew" title="Nueva nota">+</button>
+                </div>
+            </div>
+            <div class="sidebar-content">
+                <div class="notes-list" id="notesList"></div>
+            </div>
+        </aside>
+
+        <main class="editor-area">
+            <div class="editor-container" id="editorContainer">
+                <div class="empty-state">
+                    <h3>Selecciona o crea una nota</h3>
+                    <p>Comienza escribiendo para crear una nueva nota</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Insert Table Modal -->
+    <div id="tableModal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Insertar Tabla</h3>
+            <div class="modal-form">
+                <label>Filas: <input type="number" id="tableRows" value="3" min="1" max="20"></label>
+                <label>Columnas: <input type="number" id="tableCols" value="3" min="1" max="10"></label>
+                <div class="modal-buttons">
+                    <button id="insertTableBtn" class="btn-insert">Insertar</button>
+                    <button id="cancelTableBtn" class="btn-cancel">Cancelar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hide the closing </div> from first one to not duplicate -->
+    <script src="script.js"></script>
+</body>
+</html>
